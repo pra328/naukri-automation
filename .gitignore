@@ -50,3 +50,5 @@ chromedriver.exe
 *.pdf
 !resume.pdf
 resume/
+/auth/
+session.json
